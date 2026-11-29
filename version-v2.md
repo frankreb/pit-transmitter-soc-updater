@@ -1,11 +1,25 @@
 # PIT SimBridge Firmware — RAUC A/B (V2)
 
-latest: 1.2.29
-bundle: https://raw.githubusercontent.com/frankreb/pit-transmitter-soc-updater/master/pit-simbridge-1.2.29.raucb
+latest: 1.2.30
+bundle: https://raw.githubusercontent.com/frankreb/pit-transmitter-soc-updater/master/pit-simbridge-1.2.30.raucb
 min_version: 1.2.6
-size: 53872788
+size: 53893268
 
 ## Release Notes
+- Race control: a station is either plain driving or managed by race control
+  (PitLabs HUB 1.3.7 or the phone app). Leaving race control on the station
+  sticks.
+- Pre-race driver check: with the car held, each driver steers both ways and
+  presses gas and brake; race control sees who is ready.
+- Race data to the car: start lights, laps, place and the result on the car's
+  screen, and all cars go at the same moment on a countdown start (needs PIT
+  Receiver V4 firmware 4.8.23 and transmitter MCU firmware 1.3.9).
+- The phone app shows the station's error messages.
+- Fixed: the status LED showed wrong colours on some transmitters.
+- Fixed: transmission stops when the pedals are unplugged or the profile
+  changes while driving; profiles save safely.
+- Fixed: the app says when the car is linked but gets no control (ELRS Model
+  Match).
 - Road feel for the wheel: pick Soft, Normal or Sporty, or set cornering,
   braking and power, bumps and smoothness yourself (Setup → FFB).
 - Force feedback and Motion rig switches on the Drive screen, under Start
