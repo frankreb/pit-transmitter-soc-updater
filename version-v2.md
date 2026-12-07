@@ -1,21 +1,20 @@
 # PIT SimBridge Firmware — RAUC A/B (V2)
 
-latest: 1.2.30
-bundle: https://raw.githubusercontent.com/frankreb/pit-transmitter-soc-updater/master/pit-simbridge-1.2.30.raucb
+latest: 1.2.31
+bundle: https://raw.githubusercontent.com/frankreb/pit-transmitter-soc-updater/master/pit-simbridge-1.2.31.raucb
 min_version: 1.2.6
-size: 53893268
+size: 53905556
 
 ## Release Notes
-- Race control: a station is either plain driving or managed by race control
-  (PitLabs HUB 1.3.7 or the phone app).
-- Pre-race driver check: with the car held, each driver steers both ways and
-  presses gas and brake; race control sees who is ready.
-- Race data on the car's screen: start lights, laps, place and the result
-  (needs PIT Receiver V4 4.8.23 and transmitter MCU 1.3.9).
-- The phone app shows the station's error messages.
-- Fixed: the status LED showed wrong colours on some transmitters.
-- Fixed: transmission stops when the pedals are unplugged or the profile
-  changes while driving.
+- Faster car motion for force feedback and motion rigs (needs PIT
+  Receiver V4 4.10.0).
+- Road feel: new Slides effect. The wheel turns into a slide to help
+  you catch it.
+- Bumps and kerbs come from the receiver's bump measurement.
+- A short gap in the car's signal no longer drops the force.
+- Reverse force switch per wheel (the Logitech G923 needs it on).
+- Receiver: FFB & motion calibration replaces gyro calibration and
+  IMU mounting.
 - Your Wi-Fi and settings are kept across the update.
 - Installs into the inactive A/B slot and reboots into it (automatic rollback if
   it fails to boot).
